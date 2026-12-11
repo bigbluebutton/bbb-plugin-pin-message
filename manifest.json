@@ -3,7 +3,6 @@
   "name": "BbbPluginPinMessage",
   "version": "0.1.1",
   "javascriptEntrypointUrl": "BbbPluginPinMessage.js",
-  "localesBaseUrl": "https://cdn.dominio.com/pluginabc/",
   "eventPersistence": {
     "isEnabled": true,
     "maximumPayloadSizeInBytes": 1024,
